@@ -1,0 +1,136 @@
+1. Program to calculate height, width, depth using class box.
+
+
+
+Package box1;
+Public class box1
+ {
+Static class box
+{
+    Int h;
+    Int w;
+    Int d;
+    Int vol;
+}
+ Public static void main(String[] args) 
+{
+        Box obj1 = new box();
+        Obj1.d=20;
+        Obj1.w=20;
+        Obj1.h=10;
+        Int vol=obj1.d*obj1.w*obj1.h;
+System.out.println(“volume”+vol);
+ }
+
+}
+
+Output:
+ Volume 4000
+
+
+
+
+2. program to calculate the volume by using object call method 
+
+
+
+
+Package volume2;
+Class box
+{
+    Double h;
+    Double w;
+    Double d;
+    Double vol;
+}
+Public class Volume2
+ {
+Public static void main(String[] args)
+{
+      Box obj=new box();
+Obj.h=20;
+Obj.w=10;
+Obj.d=20;
+        Box obj1=new box();
+        Obj1.vol=calculatevol(obj.h,obj.w,obj.d,obj1.vol);
+System.out.println(“volume is”+obj1.vol);
+        }
+     Static double calculatevol(double h,double w, double d,double vol){
+         Vol= h*w*d;
+         Return vol;
+    }
+}
+
+Output:
+Volume is 4000
+
+3.program to perform function of add, sub, mul, div using methods type.
+
+
+
+Package calculator;
+
+Import java.util.Scanner;
+
+
+Class arithmetic
+{
+
+Public int add(int x, int y)
+{
+
+
+     Return x+y;
+}
+Public int sub(int x, int y)
+{
+
+
+     Return x-y;
+}
+Public int multi(int x, int y)
+{
+
+
+     Return x*y;
+}
+Public int div(int x, int y)
+{
+
+
+     Return x/y;
+}
+}     
+Public class Calculator 
+{
+    Public static void main(String[] args) 
+{  
+        Arithmetic obj1=new arithmetic();
+Int x,y;
+        Scanner obj=new Scanner(System.in);
+        x=obj.nextInt();
+        y=obj.nextInt();
+Int c=obj1.add(x,y);
+System.out.println(“addition value is”+c);
+Int d=obj1.sub(x,y);
+System.out.println(“subtraction value is”+d);
+Int e=obj1.multi(x,y);
+System.out.println(“multiplication value is”+e);
+Int f=obj1.div(x,y);
+System.out.println(“division value is”+f);
+}
+
+
+}
+
+Output:
+
+50
+30
+Addition value is 80
+Subtraction value is 20
+Multiplication value is 1500
+Division value 1
+
+
+
